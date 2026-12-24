@@ -2,7 +2,7 @@
 const CONFIG={name:"Robson Rodrigo Franco do Nascimento",oab:"OAB/BA 93.505",address:"Salvador – BA",phone:"(75) 98196-3383",whatsapp:"5575981963383",email:"contato@exemplo.com.br",
 social:{Instagram:"",LinkedIn:"",Facebook:""}
 /* Tráfego pago: cole aqui a tag do Google Ads / Meta Pixel e use links com ?utm_source=...&utm_campaign=... */};
-const AREAS=[["Direito Civil","Contratos, responsabilidade civil, cobranças e indenizações."],["Direito do Consumidor","Problemas com produtos, serviços, bancos, planos e prestadores."],["Família e Sucessões","Divórcio, guarda, pensão alimentícia, inventário e partilha."],["Direito Trabalhista","Vínculo, verbas rescisórias e direitos na relação de trabalho."],["Direito Previdenciário","Benefícios do INSS, aposentadorias e requerimentos."],["Direito Imobiliário","Compra e venda, locação e análise documental de imóveis."]];
+const AREAS=[["Direito Previdenciário","Benefícios do INSS, aposentadorias, pensões e requerimentos administrativos e judiciais."],["Direito Tributário","Orientação em questões fiscais, autuações, cobranças de tributos e execuções fiscais."],["Direito de Família","Divórcio, guarda, pensão alimentícia, união estável e partilha de bens."],["Direito Imobiliário","Compra e venda, locação, regularização e análise documental de imóveis."],["Direito Penal","Acompanhamento e defesa em inquéritos, processos e audiências na área criminal."],["Direito Trabalhista","Vínculo, verbas rescisórias e direitos na relação de trabalho."]];
 const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
 $$("[data-t]").forEach(e=>e.textContent=CONFIG[e.dataset.t]);
 $$('[data-l="tel"]').forEach(e=>{e.textContent=CONFIG.phone;e.href="tel:+"+CONFIG.whatsapp});
